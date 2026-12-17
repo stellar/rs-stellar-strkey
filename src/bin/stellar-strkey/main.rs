@@ -7,7 +7,7 @@ fn main() {
         match e {
             cli::Error::Clap(e) => e.exit(),
             cli::Error::Decode(_) | cli::Error::Encode(_) => {
-                Error::raw(clap::error::ErrorKind::ValueValidation, e).exit()
+                Error::raw(clap::error::ErrorKind::ValueValidation, format!("{e}\n")).exit()
             }
         }
     }

@@ -192,7 +192,7 @@ fn errors_signed_payload_invalid_padding() {
     assert_eq!(o.stdout, b"");
     assert_eq!(
         o.stderr,
-        b"error: decoding strkey: the strkey payload has non-zero padding bytes"
+        b"error: decoding strkey: the strkey payload has non-zero padding bytes\n"
     );
 }
 
@@ -203,7 +203,7 @@ fn errors_contract_invalid_payload_length() {
     assert_eq!(o.stdout, b"");
     assert_eq!(
         o.stderr,
-        b"error: decoding strkey: the strkey payload is not the expected length"
+        b"error: decoding strkey: the strkey payload is not the expected length\n"
     );
 }
 
@@ -214,7 +214,7 @@ fn errors_muxed_account_invalid_payload_length() {
     assert_eq!(o.stdout, b"");
     assert_eq!(
         o.stderr,
-        b"error: decoding strkey: the strkey payload is not the expected length"
+        b"error: decoding strkey: the strkey payload is not the expected length\n"
     );
 }
 
@@ -225,7 +225,7 @@ fn errors_checksum_mismatch() {
     assert_eq!(o.stdout, b"");
     assert_eq!(
         o.stderr,
-        b"error: decoding strkey: the strkey checksum does not match"
+        b"error: decoding strkey: the strkey checksum does not match\n"
     );
 }
 
@@ -236,7 +236,7 @@ fn errors_invalid_base32() {
     assert_eq!(o.stdout, b"");
     assert_eq!(
         o.stderr,
-        b"error: decoding strkey: the strkey is not valid base32"
+        b"error: decoding strkey: the strkey is not valid base32\n"
     );
 }
 
@@ -247,7 +247,7 @@ fn errors_private_key_checksum_mismatch_without_warning() {
     assert_eq!(o.stdout, b"");
     assert_eq!(
         o.stderr,
-        b"error: decoding strkey: the strkey checksum does not match"
+        b"error: decoding strkey: the strkey checksum does not match\n"
     );
 }
 
@@ -258,7 +258,7 @@ fn errors_empty_input() {
     assert_eq!(o.stdout, b"");
     assert_eq!(
         o.stderr,
-        b"error: decoding strkey: the strkey decodes to fewer bytes than required"
+        b"error: decoding strkey: the strkey decodes to fewer bytes than required\n"
     );
 }
 
@@ -269,7 +269,7 @@ fn errors_input_too_large() {
     assert_eq!(o.stdout, b"");
     assert_eq!(
         o.stderr,
-        b"error: strkey input too large: 182 bytes (max 181)"
+        b"error: strkey input too large: 182 bytes (max 181)\n"
     );
 }
 
